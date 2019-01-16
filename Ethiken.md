@@ -38,12 +38,17 @@ Wollt ihr also +2 auf Arkanes Wissen, dann müsst ihr in Spiritualität oder Mat
 Genauso: +1 auf Arkan und + 1 auf Materialismus erfordert -1 in Spiritualität.
 
 * Autoritarismus gegen Egalitarismus
+
 Alles Volk für den Staat oder alle Macht dem Volke. Sollen sich alle Bürger einer diktatorischen oder monarchischen Führungsperson unter ordnen oder wählt das Volk Vertreter, welche seine Interessen möglichst weise vertreten sollen. 
 
+
 * Seite
+
 Steht ihr auf der Seite des Lichts, der Dunkelheit oder des Gleichgewichts oder sympathisiert ihr mit einer Seite?
 
+
 * Kollektivismus oder Individualismus
+
 "Die Bedürfnisse Vieler Sind Wichtiger Als Die Bedürfnisse Weniger Oder Eines Einzigen"(Spock) oder "Es gibt nicht nur eine Volksindividualität, es gibt eine Stadt-, eine Dorfindividualität; jede Hütte hat seine, jede Hütte hat ihre besondere Physiognomie." (Ebner-Eschenbach, Aphorismen, 1911. Originaltext)
 
 Diese Ethik bestimmt maßgeblich, welche Form von Wirtschaft in eurem Reich möglich ist.
