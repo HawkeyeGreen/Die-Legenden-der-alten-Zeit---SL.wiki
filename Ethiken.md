@@ -42,7 +42,7 @@ Genauso: +1 auf Arkan und + 1 auf Materialismus erfordert -1 in Spiritualität.
 Alles Volk für den Staat oder alle Macht dem Volke. Sollen sich alle Bürger einer diktatorischen oder monarchischen Führungsperson unter ordnen oder wählt das Volk Vertreter, welche seine Interessen möglichst weise vertreten sollen. 
 
 
-* Seite
+* Die Seite des Lichts oder die Seite der Dunkelheit?
 
 Steht ihr auf der Seite des Lichts, der Dunkelheit oder des Gleichgewichts oder sympathisiert ihr mit einer Seite?
 
