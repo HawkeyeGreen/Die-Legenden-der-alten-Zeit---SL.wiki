@@ -19,3 +19,12 @@ Eine Nation muss in jedem Bereich eine Meinung haben. Diese darf aber auch '0' s
   * -2: Pazifist - Gewalt ist einzig die letzte Lösung für einen Konflikt. Alle anderen Wege müssen zuvor begangen werden.
   * -3: Radikaler Pazifist - Diese Nation lehnt Gewalt völlig ab. Nur wenn sie angegriffen wird, zieht sie eine gewaltsame 
         Abwehr überhaupt in Betracht.
+
+
+* Xenophilie gegen IsolationismusIch werde die Auflistung ab hier weglassen. Diese Größe beschreibt wie offen die Nation und ihre Gesellschaft gegenüber fremden Völkern und Nationen ist. Ein radikaler Isolationist hat eine eng zusammengerückte Gesellschaft, was auch zu einer hohen Resistenz gegen Spionage und kulturellen Einwirkungen Fremder ist. Gleichzeitig wird seine Diplomatie von anderen Völkern als weniger angenehm empfunden (Malus) und Migration sowie Flüchtlingsaufnahme sind ihm verboten.
+Ein Xenophiler Staat wiederum legt großen Wert auf ausgiebigen Kontakt mit fremden Völkern. Dadurch sind Migration und Diplomatie besser, aber genauso Spionage und Manipulationen.
+
+
+* Arkanes Wissen gegen Spiritualität gegen Materialismus => Weltanschauung
+
+Hier gibt es einen drei-dimensionalen Vektor, welcher für jeden der drei Faktoren einzeln bestimmt, wie sttark ausgeprägt er ist. 
