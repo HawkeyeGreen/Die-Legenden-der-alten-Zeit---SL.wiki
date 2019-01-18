@@ -52,3 +52,7 @@ Steht ihr auf der Seite des Lichts, der Dunkelheit oder des Gleichgewichts oder 
 "Die Bedürfnisse Vieler Sind Wichtiger Als Die Bedürfnisse Weniger Oder Eines Einzigen"(Spock) oder "Es gibt nicht nur eine Volksindividualität, es gibt eine Stadt-, eine Dorfindividualität; jede Hütte hat seine, jede Hütte hat ihre besondere Physiognomie." (Ebner-Eschenbach, Aphorismen, 1911. Originaltext)
 
 Diese Ethik bestimmt maßgeblich, welche Form von Wirtschaft in eurem Reich möglich ist.
+
+* Ökologe gegen Ökonome
+Stellt ihr das Wohl der Umwelt oder das Wohl der Wirtschaft an Rang 1? Könnt ihr euch da überhaupt entscheiden?
+Beides hat Vor- und Nachteile wie bei allen Ethiken.
